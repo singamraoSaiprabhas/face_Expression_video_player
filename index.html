@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Emotion Detection Project</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f4f9;
+        }
+        header {
+            text-align: center;
+            padding: 50px 0;
+            background: #2c3e50;
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h2 { color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .tech-stack { display: flex; gap: 10px; flex-wrap: wrap; margin: 20px 0; }
+        .badge {
+            background: #3498db;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.9em;
+        }
+        code {
+            background: #eee;
+            padding: 2px 5px;
+            border-radius: 4px;
+        }
+        .btn {
+            display: inline-block;
+            background: #27ae60;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        .btn:hover { background: #219150; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>AI Emotion Detection</h1>
+        <p>Real-time facial expression analysis using Python and ONNX</p>
+    </header>
+
+    <div class="container">
+        <h2>About the Project</h2>
+        <p>This project uses a Deep Learning model to detect human emotions through a webcam feed. It identifies expressions such as <strong>Happy, Sad, Angry, Fear, Disgust, Surprise,</strong> and <strong>Neutral</strong> in real-time.</p>
+
+        <div class="tech-stack">
+            <span class="badge">Python</span>
+            <span class="badge">OpenCV</span>
+            <span class="badge">ONNX Runtime</span>
+            <span class="badge">Machine Learning</span>
+        </div>
+
+        <h2>How it Works</h2>
+        <ul>
+            <li><strong>Face Detection:</strong> Uses Haar Cascades to locate faces in the video frame.</li>
+            <li><strong>Preprocessing:</strong> Resizes the face to 112x112 pixels and normalizes the data.</li>
+            <li><strong>Inference:</strong> The <code>emotion_model.onnx</code> processes the image to predict the emotion.</li>
+            <li><strong>Output:</strong> Displays the result directly on the camera feed.</li>
+        </ul>
+
+        <h2>How to Run Locally</h2>
+        <p>1. Install requirements:</p>
+        <code>pip install opencv-python numpy onnxruntime moviepy</code>
+        <p>2. Run the script:</p>
+        <code>python main.py</code>
+
+        <br>
+        <a href="https://github.com/singamraoSaiprabhas/face_Expression_video_player" class="btn">View Source Code on GitHub</a>
+    </div>
+
+</body>
+</html>
